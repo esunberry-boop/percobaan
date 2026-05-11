@@ -332,6 +332,18 @@ footer{background:var(--dark);color:rgba(255,255,255,.65);padding:3.5rem 2rem 2r
   .admin-stats{grid-template-columns:1fr;}
 }
 </style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+
+<script>
+const SUPABASE_URL = 'https://fjyjiejopnnragxulies.supabase.co';
+const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZqeWppZWpvcG5ucmFneHVsaWVzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg1MjEyNjMsImV4cCI6MjA5NDA5NzI2M30.5s5KH1AS5a8Ha7gxsmWKyeGf9iOzK07Cp3CmFZFBbW8';
+
+const supabase = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+</script>
+
 </head>
 <body>
 <div class="toast" id="toast"></div>
